@@ -1,3 +1,2 @@
 # ACE 云端黑名单 v2 - 一行一个玩家ID（32 位），`#` 开头为注释。客户端只读，写入仅限仓库拥有者。
-# updated 2026-12-27T08:53:51.567Z count=1 hard=1 minReports=2 expireDays=180
-deadbeefdeadbeefdeadbeefdeadbeef
+# updated 2026-12-27T08:53:57.875Z count=0 hard=0 minReports=2 expireDays=180
