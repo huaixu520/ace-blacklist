@@ -1,1 +1,3 @@
 # ACE 云端黑名单 v1 - 一行一个 SteamID64，`#` 开头为注释。客户端只读，写入仅限仓库拥有者。
+# updated 2026-12-27T08:33:53.082Z count=1 minReports=2 expireDays=180
+76561190000000001
