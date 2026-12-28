@@ -1,9 +1,9 @@
 {
  "version": 2,
- "updated": "2026-12-28T22:16:09.898Z",
+ "updated": "2026-12-28T22:30:10.784Z",
  "count": 127,
  "hard": 126,
  "minReports": 2,
  "expireDays": 180,
- "sha256": "38f6308719ab062edc131749b25ce26b0b1c18c5fa6a9df0170ab6bdfca93d78"
+ "sha256": "ee1de6579f9dfa4dc55060f62f8b117ec812c9c5773607b2277f92d9e425659d"
 }
