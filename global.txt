@@ -1,5 +1,5 @@
 # ACE 云端黑名单 v2 - 一行一个玩家ID（32 位），`#` 开头为注释。客户端只读，写入仅限仓库拥有者。
-# updated 2026-12-30T16:45:10.582Z count=22 hard=22 minReports=2 expireDays=180
+# updated 2026-12-30T17:00:11.497Z count=23 hard=23 minReports=2 expireDays=180
 0d8ad48c341843cda353bf4d69368165
 14b03e48564b447e941ce3cd17fb7f89
 3fda5c9e5b9340d3b5d5a051c110cbf8
@@ -7,6 +7,7 @@
 460139cb3ad04dc895cbe12c33588725
 4ffdb93d8dd848a8b5983cb3af3097ed
 53a040d450bc4bc7be2b6add378a60b1
+608940cb15a744f08ca1794b685dc349
 64788caf70bd479b9048e22ab49bcfad
 78a88a98bd794a2f9ea6af70b797c806
 7af52947d3494d09b02741aba5fe4a14
